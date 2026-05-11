@@ -1,0 +1,27 @@
+{
+    "target": "churn",
+    "features_to_drop": [
+        "user_id",
+        "order_frequency_week"
+    ],
+    "low_importance_features": [
+        "weekly_spending_share",
+        "discount_usage_rate",
+        "avg_order_value",
+        "median_order_value",
+        "seasons"
+    ],
+    "best_params": {
+        "model__C": 0.05,
+        "model__class_weight": null,
+        "model__penalty": "l2",
+        "model__solver": "liblinear"
+    },
+    "cv_best_pr_auc": 0.6806291146242747,
+    "test_metrics": {
+        "PR AUC": 0.7221112717278935,
+        "Precision": 0.8676470588235294,
+        "Recall": 0.46825396825396826,
+        "F1": 0.6082474226804123
+    }
+}
